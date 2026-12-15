@@ -1,0 +1,46 @@
+{
+  "name": "vertrilab-public-data-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js CLI and MCP config generator connecting developers and AI agents to official zero-key U.S. government APIs and technical web auditors via Apify's hosted MCP Server.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Liam Olse",
+  "homepage": "https://vertrilab.com/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/openfield-liam/vertrilab-public-data-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/openfield-liam/vertrilab-public-data-mcp/issues"
+  },
+  "bin": {
+    "vertrilab-mcp-config": "./bin/cli.js"
+  },
+  "exports": {
+    ".": "./src/catalog.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "LICENSE",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "apify",
+    "public-data",
+    "sec-edgar",
+    "openfda",
+    "austin-open-data",
+    "wcag",
+    "cro",
+    "vertrilab"
+  ],
+  "scripts": {
+    "test": "node --test test/unit.test.js"
+  }
+}
