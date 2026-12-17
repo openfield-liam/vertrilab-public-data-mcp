@@ -1,5 +1,7 @@
 # vertrilab-public-data-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-openfield-liam-vertrilab-public-data-mcp-fe11b33c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-openfield-liam-vertrilab-public-data-mcp-fe11b33c)
+
 Zero-dependency Node.js (`>=20`) CLI, JavaScript catalog, and Model Context Protocol (MCP) config generator connecting developers and AI agents to official zero-key U.S. government APIs and technical web auditors via Apify's hosted MCP Server (`https://mcp.apify.com/`).
 
 - **Zero runtime npm dependencies**: Pure Node.js ESM using built-in modules only.
