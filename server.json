@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.openfield-liam/vertrilab-public-data-mcp",
+  "title": "Vertrilab Public Data & Web Audit MCP",
+  "description": "US Austin permits, SEC Form 4, openFDA recalls, WCAG & CRO audits via Apify MCP.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/openfield-liam/vertrilab-public-data-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=openfield.liam/austin-tx-commercial-permits-feed,openfield.liam/wcag-accessibility-conversion-auditor,openfield.liam/sec-edgar-insider-form4-feed,openfield.liam/us-fda-recalls-enforcement-feed,openfield.liam/landing-page-cro-speed-auditor",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer <YOUR_APIFY_API_TOKEN>",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
